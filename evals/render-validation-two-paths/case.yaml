@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: render-validation-two-paths
+expected_outcome: |
+  先区分两条调用路径。让 load() 在反序列化后验证，再让 render() 只接受已验证快照。新建路径不重复验证，读库得到的损坏或旧格式数据仍应被拒绝。

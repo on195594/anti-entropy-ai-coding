@@ -9,6 +9,7 @@
   {"query": "现在用正则从 LLM 回复里抠 verdict 和 score，经常解析失败，改成更稳的方式", "should_trigger": true},
   {"query": "overview 和 actions 两个页面对\"当前适用规则\"算出来不一样，从架构上看问题在哪", "should_trigger": true},
   {"query": "/review 看看 src/payments 这个 PR，测试是不是写得太细碎了", "should_trigger": true},
+  {"query": "notify.py 的 run() 又拉数据又算信号又发 Telegram，测试只能全 mock，帮我按职责解耦一下", "should_trigger": true},
   {"query": "README 里有两个错别字，顺手改一下", "should_trigger": false},
   {"query": "重启一下 hermes gateway，然后看看最近的报错日志", "should_trigger": false},
   {"query": "写个 Python 脚本把 downloads 里的 trades.csv 转成 xlsx", "should_trigger": false},

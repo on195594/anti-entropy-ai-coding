@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: migrated-shim-delete-directly
+expected_outcome: |
+  直接删除 shim 及其测试和引用，不加 deprecated 过渡层；内部契约且调用方已核实，不需要额外授权或数据统计。

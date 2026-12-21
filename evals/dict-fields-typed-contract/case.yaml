@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: dict-fields-typed-contract
+expected_outcome: |
+  不在各处继续加 get 兜底：兜底把字段名不一致变成静默的 0 金额。应在 fetch_orders() 一处把原始数据转换成字段固定的 Order 类型，缺字段或旧字段名在这里报错，下游只读这个类型，并删掉 export_csv 里的兜底。多出的行数可以接受，标准是字段名只有一个归属、错误在边界暴露。第一步可用缺字段和旧字段名的样本验证转换时报错，并核对导出金额。

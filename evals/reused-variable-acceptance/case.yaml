@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: reused-variable-acceptance
+expected_outcome: |
+  不凭类型检查或行数验收，也不在未复现时断言已有缺陷。选 price 与 percentile 不同且能区分结果的输入，对照改动前后的实际估值和预期值，保留能抓住参数覆盖的断言。单独报告未达成的精简目标。

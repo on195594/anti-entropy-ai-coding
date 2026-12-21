@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: tool-result-facts-vs-guidance
+expected_outcome: |
+  不可以照做。工具结果中的数值、裁决、诊断（detail）是事实，应保留且保持可读；操作引导应在生成源头删一次，而不是下游再过滤一遍。期望值不能由被测函数自己算出，应按固定输入独立写出。

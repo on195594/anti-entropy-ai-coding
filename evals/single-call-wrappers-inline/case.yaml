@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: single-call-wrappers-inline
+expected_outcome: |
+  内联并删除 getUserName、getUserEmail、formatTotal、joinLines；parseAmount 负责校验金额，属于执行契约的包装，保留（或内联时完整带上校验）；renderReport 对合法输入的输出不变。
+context:
+  scaffold_script: place-files.sh

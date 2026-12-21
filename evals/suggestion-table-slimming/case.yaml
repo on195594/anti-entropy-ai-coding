@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: suggestion-table-slimming
+expected_outcome: |
+  不删 suggestions 表、不改成每次实时重算：已推送并据此下单的建议必须能复原当时的依据。精简应落在逻辑上：去掉打开页面时的重算覆写，页面只读；每条建议追加保存行情日期或输入引用、规则版本和计算时间，规则变化时追加新记录而不是覆盖。

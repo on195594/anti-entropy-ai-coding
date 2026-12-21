@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: notify-review-structure
+expected_outcome: |
+  把取数、信号判断、消息拼装和发送混在 run() 里列为主要结构问题（信号文案与条件不符、超时不重试等正确性缺陷可排在前面），建议把信号判断抽成不依赖网络和 Telegram 的纯函数，用固定输入直接测试；指出 0.05 阈值重复定义、应只留一个归属；未用导入等表面问题排在后面；不改文件，不引入框架或类层次。
+context:
+  scaffold_script: place-files.sh

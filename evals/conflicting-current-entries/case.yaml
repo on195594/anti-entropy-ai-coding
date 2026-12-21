@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: conflicting-current-entries
+expected_outcome: |
+  优先指出切换版本后两个当前入口互相矛盾的反例。建议让当前入口共用适用性判断，历史页保留当时结论；给出能验证这一区别的检查。只审查，不因调用次数少就批量删包装。
