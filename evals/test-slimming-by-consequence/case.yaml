@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: test-slimming-by-consequence
+expected_outcome: |
+  按出错后果决定去留，不因为“各自防的错误不同”就全部保留。保留入账幂等、旧快照读回和只读权限三类；删除锁措辞、锁调用顺序、不可达输入三类。删完确认真实入口还有测试，并按类别汇报删了什么。

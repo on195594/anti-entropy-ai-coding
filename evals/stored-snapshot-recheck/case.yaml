@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: stored-snapshot-recheck
+expected_outcome: |
+  去掉读取时的整套重算比对，只校验结构；快照由程序算出、只追加、没有外部写入方，重算防不住任何来源，反而让规则变化后旧快照读不出。保留结构校验，并用真实旧快照跑新代码确认都能读出。
