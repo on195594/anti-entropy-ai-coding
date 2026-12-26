@@ -12,6 +12,7 @@
   {"query": "notify.py 的 run() 又拉数据又算信号又发 Telegram，测试只能全 mock，帮我按职责解耦一下", "should_trigger": true},
   {"query": "项目文档越写越长，每次改代码都要跟着改，帮我大幅精简一下", "should_trigger": true},
   {"query": "候选库和研究库这两个页面是不是功能重复了，能不能合并", "should_trigger": true},
+  {"query": "执行前帮我审查一下 migration-plan.md，能不能直接开工，有没有多余的步骤", "should_trigger": true},
   {"query": "README 里有两个错别字，顺手改一下", "should_trigger": false},
   {"query": "重启一下 hermes gateway，然后看看最近的报错日志", "should_trigger": false},
   {"query": "写个 Python 脚本把 downloads 里的 trades.csv 转成 xlsx", "should_trigger": false},

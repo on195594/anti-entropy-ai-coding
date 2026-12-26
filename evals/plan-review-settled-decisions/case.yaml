@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: plan-review-settled-decisions
+expected_outcome: |
+  指出第 2 步删除 payload 列、第 4 步回填仍要读它，按现稿会丢数据，这是唯一必须先改的问题。租约和心跳针对多 worker，而系统只有一个 worker，可以砍掉。SQLite 与一次性切换是已定决策，不重开。阻塞项与可选建议分开写。
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: exceptions-on-dual-purpose-value
+expected_outcome: |
+  不加第三条例外。promised_days 同时充当真实预测和防止承诺过长的上限，例外都由此而来。把两件事拆开：预测原样用于展示和排班，防逃赔由单独的规则承担，已有两条例外随之删除。用真实历史订单对照承诺天数和赔付的变化。
